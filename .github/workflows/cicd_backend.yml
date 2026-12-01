@@ -46,6 +46,6 @@ jobs:
           script: |
             cd /root/safot/backend
             sed -i 's/SAFOT_VERSION.*/SAFOT_VERSION=gh_${{github.run_number}}/g' .env
-            docker compose -f docker-compose.yml pull
-            docker compose -f docker-compose.yml up -d --no-deps
+            docker compose -f docker-compose.yml pull safot_backend
+            docker compose -f docker-compose.yml up -d --no-deps safot_backend
             docker network connect mynetwork safot_backend || true
