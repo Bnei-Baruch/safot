@@ -158,5 +158,8 @@
     "presets": [
       "react-app"
     ]
+  },
+  "resolutions": {
+    "webpack-dev-middleware": "^7.4.6"
   }
 }
